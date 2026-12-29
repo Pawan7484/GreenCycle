@@ -9,6 +9,24 @@ green-cycle/
 └── frontend/   React app        (port 5173)
 ```
 
+## Screenshots
+
+### 1. Login
+
+<img src="docs/screenshots/01-login.png" alt="GreenCycle login screen" width="800">
+
+### 2. Dashboard
+
+<img src="docs/screenshots/02-dashboard.png" alt="GreenCycle recycling dashboard" width="800">
+
+### 3. Rewards
+
+<img src="docs/screenshots/03-rewards.png" alt="GreenCycle rewards page" width="800">
+
+### 4. Leaderboard
+
+<img src="docs/screenshots/04-leaderboard.png" alt="GreenCycle leaderboard" width="800">
+
 ## Features
 - **Login / Register** (pehla page) – JWT authentication, BCrypt password
 - **Waste deposit** – type + weight daalo, coins automatically milte hain
